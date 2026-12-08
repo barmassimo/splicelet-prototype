@@ -4,6 +4,8 @@
 > This repository contains the original Python prototype of Splicelet. The project
 > has since been reimplemented in C++ for improved performance. This repository is
 > preserved for historical reference and is no longer maintained.
+>
+> [Visit the current C++ version of Splicelet](https://github.com/barmassimo/splicelet).
 
 A local Windows video editor for straightforward, non-destructive editing.
 All media processing runs on your computer.
